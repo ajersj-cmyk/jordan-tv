@@ -267,6 +267,7 @@ SPECS = [
     ("muppets","Muppets","MUPPETS","",(80,200,70),(12,50,18),(255,220,50),e_frog),
     ("sports-movies","Sports Movie Night","SPORTS MOVIES","",(255,220,60),(15,45,20),(255,255,255),e_ball),
     ("sitcoms","Sitcoms","SITCOMS","",(255,230,140),(70,20,100),(80,210,255),e_tv),
+    ("family-movies","Family Movies","FAMILY MOVIES","",(255,220,70),(40,20,90),(255,140,40),e_popcorn),
 ]
 
 def fit(text, maxw, maxh):
